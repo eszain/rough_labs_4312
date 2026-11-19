@@ -1,0 +1,29 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam packageStyle rectangle
+skinparam rectangle {
+  RoundCorner 8
+}
+
+package "Coverage Gaps Identified" {
+  rectangle "Gap A\nG-15 <-> Police Liaison\nNo direct electronic interface" as GA #FFE9E9
+  rectangle "Gap B\nQR-014 consent link\nmissing on FR-015 (v2.0)" as GB #FFF5E0
+  rectangle "Gap C\nQR-013 fit target vs FR-002\nmissing synonym/typo semantics" as GC #FFF5E0
+}
+
+package "Current Mitigation" {
+  rectangle "Boundary rationale\nManual police handover\nkept out-of-scope" as MA #EAF7EA
+  rectangle "Sprint 2 feedback correction\nFB-06 links QR-014 -> FR-015" as MB #EAF7EA
+  rectangle "Phase A validation focus\nempirical ranking test" as MC #EAF7EA
+}
+
+GA --> MA : justified
+GB --> MB : corrected
+GC --> MC : planned validation
+
+note bottom
+Use this as the Lab 10 Activity B visual summary.
+end note
+@enduml

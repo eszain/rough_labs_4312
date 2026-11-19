@@ -1,0 +1,33 @@
+@startuml
+left to right direction
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam rectangle {
+  BackgroundColor #F9FBFD
+  BorderColor #2F4F6F
+  RoundCorner 8
+}
+
+rectangle "Evidence / Source\nELIC-02, S-03" as E
+rectangle "Stakeholder / Goal\nSTK-02, STK-04\nG-12, G-22" as G
+rectangle "Requirement\nFR-001, FR-003, FR-014\nQR-003" as R
+rectangle "Scenario / Use Case\nUC-02, UC-03" as U
+rectangle "Model\nDomain + Behavioral\nGoal Model" as M
+rectangle "Acceptance / Fit Criteria\nAC2-FR-001\nAC2-FR-003\nAC2-FR-014\nFIT2-QR-003" as A
+rectangle "Validation Tests\nRT-001, RT-003\nRT-006, RT-008" as V
+rectangle "GitHub Issues\n#7, #10, #28, #16" as I
+
+E --> G : informs
+G --> R : operationalized by
+R --> U : realized in
+U --> M : constrained by
+M --> A : verified by
+A --> V : tested by
+V --> I : tracked in
+
+note bottom of R
+Primary Lab 10 sample set:
+FR-001, FR-003, FR-014, QR-003
+end note
+@enduml

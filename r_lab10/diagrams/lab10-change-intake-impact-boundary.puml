@@ -1,0 +1,28 @@
+@startuml
+left to right direction
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam rectangle {
+  RoundCorner 10
+}
+
+rectangle "CR-INSTR-01\n(verbatim, unrevised)" as CR #E8F1FF
+rectangle "Ambiguities + Assumptions\nclarification questions" as QA #FFF5E0
+rectangle "Direct impact candidates\nGoals, FR/SR/QR, constraints" as DI #FFE9E9
+rectangle "Second-order impact scan\nmodels, dependencies, tests, priorities" as SI #FFE9E9
+rectangle "Initial impact boundary\n(no baseline edits yet)" as B #EAF7EA
+rectangle "Phase B analysis inputs\nimpact-analysis + alternatives" as P #E8F1FF
+
+CR --> QA : intake first
+QA --> DI : interpret scope
+DI --> SI : propagate
+SI --> B : define boundary
+B --> P : handoff
+
+note right of B
+Lab 10 expectation:
+identify impact without
+editing baseline v2.1
+end note
+@enduml
