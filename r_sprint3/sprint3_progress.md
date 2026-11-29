@@ -125,7 +125,8 @@ Everyone: push to the two branches, not to `main`. On the GitHub website, choose
 * [x] change/instructor-change-request.md (`sprint3-change-v3`). No new Issue: #44 is the record.
 * [ ] Post the clarification questions on Issue #44 (`r_sprint3/issue-44-comment-draft.md`). After the impact analysis, comment again listing the affected requirement Issues.
 * [ ] Open both pull requests now and request reviews (Zuhaib for Phase A, Sufyan for the change PR).
-* [ ] requirements-baseline-v3.md and baseline-change-summary.md (Stage 3, after the impact analysis), including the FB-02, FB-04 and FB-06 edits.
+* [ ] requirements-baseline-v3.md and baseline-change-summary.md (Stage 3, after the impact analysis), including the FB-02, FB-04 and FB-06 edits, plus the v3.0 rows in traceability.md once Phase A has merged.
+* [ ] After the Phase A PR merges, merge `main` into `sprint3-change-v3` so the change PR shows only change files. (`main` was already merged into `sprint3-phase-a` at `a0a06c7` to bring in requirements-test.md.)
 * [ ] Merge, tag `requirements-baseline-v3.0`, retrospective, final consistency pass.
 
 ### Member 2: Muhammad Sufyan (abdullah998020-gif)
