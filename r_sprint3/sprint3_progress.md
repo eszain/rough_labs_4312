@@ -70,7 +70,10 @@ Done, thank you. Optional, on branch `sprint3-phase-a`: one GitHub Issue per Maj
 
 ### Zain (eszain)
 
-* Now: `doc/sprint3/retrospective.md` and `doc/sprint3/ai-use.md` on `sprint3-change-v3`.
+* [x] `doc/sprint3/retrospective.md` on `sprint3-change-v3` (`f3f72af`).
+* [ ] `doc/sprint3/ai-use.md` on `sprint3-change-v3`.
+* [ ] Apply Zuhaib's two regression notes to v3.0: record the UC-02 Exception 7a emergency exemption (§6 or the FR-023 row), and reword "until the instructor answers CQ-1 to CQ-6" in §1 and §6 to say the questions were recorded and not posted.
+* [ ] Copy the regression results into the change summary's status column now (`regression-validation.md` is in).
 * After traceability is in and Zuhaib approves: mark #45 "Ready for review", merge it, merge `main` into `sprint3-change-v3`, then add the v3.0 rows to `traceability.md`.
 * After the regression file is in: copy its results into the change summary's status column, apply the D-51 decision, and mark #46 "Ready for review".
 * After Sufyan approves: merge #46, tag `requirements-baseline-v3.0`, and check `main` one last time.
@@ -104,7 +107,7 @@ State at 8:00 PM: `main` at `be747d9`; `sprint3-phase-a` at `41243df`; `sprint3-
 | validation/validation-plan.md | 3.1 (4) | [x] | Optional: participant names. |
 | validation/validation-evidence.md | 3.2, 3.4 (10) | [x] | Optional: activity dates. |
 | validation/requirements-tests.md | 3.3 (4) | [~] | RT-001 to RT-010. RT-007's Ready status is debatable; RT-011 to RT-014 come with regression. |
-| validation/regression-validation.md | 5.5 (3) | [ ] | Zuhaib, by 10:30 PM. |
+| validation/regression-validation.md | 5.5 (3) | [x] | Zuhaib (`d2c7de2`, 8:22 PM). 43 checks: 33 pass, 0 fail, 1 needs clarification (RT-013 deadline, CQ-4), 1 not run (RT-014, FR-012 deferred), 8 open (6 wait for the models update; 2 are defect-log links and G-16 in the goal model). No new contradiction. |
 | traceability.md | 4.1 to 4.3 (16) | [ ] | Sufyan, by 9:30 PM. Nothing pushed yet. |
 | change/instructor-change-request.md | 5.1 (4) | [x] | On `sprint3-change-v3`. |
 | change/impact-analysis.md | 5.2, 5.4 (13) | [x] | Zuhaib. Recommends Response B. |
@@ -112,7 +115,7 @@ State at 8:00 PM: `main` at `be747d9`; `sprint3-phase-a` at `41243df`; `sprint3-
 | requirements-baseline-v3.md | 6.1 (6) | [x] | Zain (`2d01f06`). 40 selected, 42 total, 34 first release; FR-023 to FR-025 added; 21 requirements marked as changed. |
 | baseline-change-summary.md | 6.1 | [x] | Zain (`2d01f06`). Statuses read "Pending" until regression runs. |
 | models and scenarios | 6.3 (2) | [ ] | Zuhaib, by 9:30 PM. |
-| retrospective.md | 7.1 (2) | [ ] | Zain, now. |
+| retrospective.md | 7.1 (2) | [x] | Zain (`f3f72af`). All ten Handout §14 items, using the regression results. |
 | ai-use.md | 7.2 (2) | [ ] | Zain, now (moved from Sufyan). |
 | GitHub | 6.2 (4) | [~] | Tags v2.0 and v2.1-prechange; draft PRs #45 and #46 with reviewers; #46 references Issue #44 and the 28 affected requirement Issues. Missing: reviews, merges, the v3.0 tag. |
 
@@ -193,8 +196,8 @@ v3.0 changes (the full list is in impact analysis §6.2 and §7, and in the chan
 * [~] At least two response alternatives were compared (needs merge)
 * [ ] A change-propagation representation was produced (Sufyan)
 * [~] Baseline v3.0 preserves requirement history (needs merge)
-* [ ] Regression validation was performed after the change (Zuhaib)
+* [~] Regression validation was performed after the change (Zuhaib, `d2c7de2`; needs merge)
 * [ ] GitHub Issues/PRs/links make the evolution reconstructable (reviews, merges)
 * [ ] AI use, if any, was disclosed and verified (Zain)
-* [ ] The Sprint 3 retrospective was completed (Zain)
+* [~] The Sprint 3 retrospective was completed (Zain, `f3f72af`; needs merge)
 * [ ] The final Baseline v3.0 tag/checkpoint exists (Zain)
