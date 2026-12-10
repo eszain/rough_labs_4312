@@ -2,7 +2,8 @@
 
 ## Branch & Release Rules
 
-* **Target branch for all commits:** `baseline-v4.0` (branched from `main`, after `requirements-baseline-v3.0` is already tagged).
+* **Source sync:** `rough_labs_4312/sprint4/` has been updated with all 27 latest files from `sprint4.zip` (including the card-format `final/requirements-baseline-v4.md`).
+* **Target branch for all commits:** `baseline-v4.0` (already created from `main` at `a99fed0` and pushed to `origin/baseline-v4.0`, with `requirements-baseline-v3.0` already tagged).
 * **Do not push directly to `main`.** All four members commit and push their assigned files to `baseline-v4.0`.
 * **Keep folder paths exact:** Copy files from `rough_labs_4312/sprint4/...` into `doc/sprint4/...` in `eecs4312-project-group-11` without moving `models/` or `evidence/` (the specification links to `../models/*.svg`).
 * **Final PR & Tag:** Once all four members have pushed to `baseline-v4.0`, open a Pull Request from `baseline-v4.0` -> `main`, complete the peer reviews listed below, merge into `main`, and create/push the final tag `requirements-baseline-v4.0-final`.
@@ -25,7 +26,7 @@ Each member's files align with their assigned responsibilities in `finalization-
 | `doc/sprint4/ai-use.md` | `Add Sprint 4 AI use and human review record` |
 | `doc/sprint4/presentation/video-link.md` | `Add final presentation link record` *(update once video is uploaded)* |
 
-* **Extra GitHub step:** Create and push branch `baseline-v4.0` first so everyone else can pull it. Open the final PR (`baseline-v4.0` -> `main`) once all four pushes are in.
+* **Extra GitHub step:** `baseline-v4.0` is already created and pushed. Open the final PR (`baseline-v4.0` -> `main`) once all four pushes are in.
 * **Peer Review Assignment:** Review Anirudh's validation summary, evidence dataset, and unresolved issues register.
 
 ---
@@ -85,13 +86,7 @@ Each member's files align with their assigned responsibilities in `finalization-
 
 ## Quick Git Workflow for Everyone
 
-1. **Zain creates the branch first:**
-   ```powershell
-   git checkout main
-   git pull origin main
-   git checkout -b baseline-v4.0
-   git push -u origin baseline-v4.0
-   ```
+1. **Branch status:** `baseline-v4.0` is already live on GitHub (`origin/baseline-v4.0`). Everyone can pull it directly.
 2. **Each teammate switches to `baseline-v4.0` and pulls before committing:**
    ```powershell
    git fetch origin
